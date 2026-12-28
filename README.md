@@ -22,8 +22,8 @@ A six-tab Excel model and Power BI dashboard for a headcount and operating expen
 - Headcount is flat at 17,477 all year. Hires match exits (1,899 each), so net new hires are zero by design.
 - OpEx grows 6.2% year on year, against LE revenue growth of 11.4%.
 - The largest drivers are carriage and freight (−157) and royalty (−84).
+<img width="1836" height="702" alt="image" src="https://github.com/user-attachments/assets/79204171-a7b1-45f5-97f6-4b5aadde2e50" />
 
-![KPI tab headline results](images/excel-kpi-headline.png)
 
 ## Power BI dashboard
 
@@ -31,13 +31,15 @@ The dashboard has two pages, built on a single fact table.
 
 ### Summary
 
-![Power BI Summary page](images/powerbi-summary.png)
+<img width="1512" height="932" alt="image" src="https://github.com/user-attachments/assets/1f15471c-69ea-479b-82ff-6b74e5b7433b" />
+
 
 Cards for AOP, LE, variance and average FTE, the AOP and LE trend by quarter, payroll by department, non-payroll by cost line, and average headcount by department and quarter. An Actual/Forecast slicer filters all visuals.
 
 ### Driver
 
-![Power BI Driver page](images/powerbi-driver.png)
+<img width="1516" height="861" alt="image" src="https://github.com/user-attachments/assets/7f920e44-11cc-4b67-b744-86a64c1ecaaf" />
+
 
 A variance table and bar chart by cost line, a treemap of LE spend mix, and a waterfall from zero to the total variance.
 
@@ -85,7 +87,8 @@ The scenario switch is on the **Control** tab, cell D36: 1 = Upside, 2 = Base, 3
 
 **Not yet tested:** headcount, attrition and merit sensitivities. These will need separate runs before any figures are published.
 
-![Control tab scenario switch](images/excel-control-switch.png)
+<img width="1047" height="230" alt="image" src="https://github.com/user-attachments/assets/0bfbdf72-1558-48bc-935c-1ed41190401d" />
+
 
 ## Model structure
 
@@ -133,7 +136,8 @@ The **Model Audit** tab runs 20 live checks, including:
 
 The summary cell (D7) reads "✔ All checks passed" when every check passes.
 
-![Model Audit summary](images/excel-audit.png)
+<img width="1092" height="497" alt="image" src="https://github.com/user-attachments/assets/9f6e82e6-dde6-4029-b5bb-aa0d9a7f2fcb" />
+
 
 ## Limitations and placeholders
 
@@ -156,4 +160,4 @@ The summary cell (D7) reads "✔ All checks passed" when every check passes.
 
 ## Author
 
-CA Geeta Krishna V · [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE-ID) · cageetakrishna@gmail.com
+CA Geeta Krishna V · [LinkedIn](https://www.linkedin.com/in/cageetakrishnav/) · cageetakrishna@gmail.com
